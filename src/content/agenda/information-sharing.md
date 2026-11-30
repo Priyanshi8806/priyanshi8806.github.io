@@ -1,23 +1,22 @@
 ---
-title: What information should supply chain partners share — and who captures the value?
+title: "How can AI and optimisation support resilient supply-chain decisions?"
 order: 2
-short: Information sharing
-summary: Sharing demand data dampens the bullwhip effect, but the gains are rarely split evenly. I want to study when sharing is stable, who benefits, and how contracts and platforms change the answer.
+short: "Resilient supply chains"
+summary: "I want to understand how imperfect, changing information about disruptions affects routing, capacity and inventory decisions—and whether verified AI extraction and robust optimisation can help."
 stage: next
-methods: [Analytical modeling, Simulation, Panel econometrics]
+methods: ["Robust optimisation", "LLM information extraction", "Scenario analysis"]
 ---
-
-<!-- PLACEHOLDER: replace with your own question. -->
 
 ## Why it matters
 
-[Add the stake in one or two sentences.]
+During logistics disruptions, route restrictions and available capacity can change faster than planning systems are updated. Decisions that assume perfect information may become infeasible or costly.
 
-## What we don't know yet
+## Questions I want to investigate
 
-- When does a retailer have an incentive to share point-of-sale data truthfully?
-- How do data-sharing platforms change bargaining power upstream?
+- Can LLMs extract verified operational constraints and effective dates from maritime advisories?
+- How do outdated or incorrect inputs affect routing feasibility, cost and delivery reliability?
+- When do robust optimisation or constrained reinforcement learning methods outperform deterministic planning under evolving disruptions?
 
-## How I would approach it
+## Motivation
 
-Start with a **stylized model** of a two-tier chain, calibrate it with **simulation**, and test predictions using **panel data** on [industry]. See the [bullwhip explainer](/explainers/bullwhip/) for the intuition.
+My work in freight operations at Kuehne+Nagel, including exposure to Red Sea shipping disruptions, motivated these questions. These are proposed research directions, not completed studies.
