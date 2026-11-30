@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Bachelor's Project: Queueing Model of a Hospital Emergency Department"
 short: "Bachelor's project"
 kind: academic

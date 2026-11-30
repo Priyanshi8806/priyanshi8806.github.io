@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Do Store Managers Know Better? Evidence from Algorithmic Forecast Overrides
 short: "Forecast overrides"
 kind: paper

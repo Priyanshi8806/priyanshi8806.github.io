@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Master's Thesis: [Title]"
 short: "Master's thesis"
 kind: academic

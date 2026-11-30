@@ -9,15 +9,15 @@ export const site = {
 
   // Shown above the headline on the home page.
   status:
-    'Research Associate at ISB · PhD applicant for Fall 2027 · Information Systems & Operations',
+    'Research Associate at ISB · Information Systems · Operations & AI',
 
   // The research question highlighted on the home page.
   question:
-    'How do AI and digital technologies reshape decision-making, work, organizations, and communities?',
+    'How can AI, reliable information, and optimisation improve decisions under uncertainty?',
 
   // Short introduction shown on the home page.
   intro:
-    'I am a Research Associate at the Indian School of Business, where I study AI, digital technologies, and technology-enabled decision-making using large-scale digital-trace and text data, causal inference, NLP, LLM evaluation, panel methods, and machine learning. My current research spans geographic bias in LLMs, AI coding assistants and technical debt, the future of work, and the evolution of AI firms. Before moving into academic research, I worked in logistics and operations at Kuehne+Nagel, an experience that shaped my interest in how information, technology, and operational decisions interact.',
+    'I am a Research Associate in Information Systems at the Indian School of Business. My work examines geographic differences in LLM responses, AI coding assistants, and technology adoption through large-scale datasets and quantitative analysis. Previously, at Kuehne+Nagel, I worked on freight operations, warehouse management systems, inventory scheduling, and Excel-based truck capacity planning. These experiences motivate my interest in how emerging technologies and optimisation can support robust decisions in supply chains and organizations.',
 
   role: 'Research Associate, Indian School of Business',
   location: 'Hyderabad, India',

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Sharing Point-of-Sale Data in Multi-Tier Supply Chains — Who Benefits?
 short: "POS data sharing"
 kind: paper
