@@ -189,8 +189,17 @@ sections:
 
   - title: References
     items:
-      - what: "Prof. Deepa Mani"
+      - what: "[Prof. Deepa Mani](https://www.isb.edu/faculty-and-research/faculty-directory/deepa-mani)"
         where: "Indian School of Business · Deepa_Mani@isb.edu"
 
-      - what: "Prof. Manoj Kumar Tiwari"
+      - what: "[Prof. Manoj Kumar Tiwari](https://en.wikipedia.org/wiki/Manoj_Kumar_Tiwari_%28academic%29)"
         where: "Indian Institute of Management Mumbai · mkt009@gmail.com"
+
+      - what: "[Prof. Bhavna Rai](https://www.isb.edu/faculty-and-research/faculty-directory/bhavna-rai)"
+        where: "Indian School of Business · Econometrics A"
+
+      - what: "[Prof. Nishant Chadha](https://www.linkedin.com/in/nishant-chadha-82846538)"
+        where: "Research collaborator · Geographic Bias in LLMs"
+
+      - what: "[Prof. Vasundhara Sharma](https://www.isb.edu/faculty-and-research/faculty-directory/vasundhara-sharma)"
+        where: "Research collaborator · AI Coding Assistants and Technical Debt"
