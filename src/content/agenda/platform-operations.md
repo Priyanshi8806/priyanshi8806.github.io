@@ -1,23 +1,22 @@
 ---
-title: How do a platform's operational choices shape the behavior of the people on it?
+title: "How does AI adoption change work and organisational processes?"
 order: 3
-short: Platform operations
-summary: Matching rules, wait-time displays, and pricing algorithms are operational levers that quietly steer workers and customers. I want to measure those effects and design better levers.
-stage: someday
-methods: [Causal inference, NLP / LLMs, Machine learning]
+short: "AI & organisational change"
+summary: "I am interested in the implications of generative AI for software work, technical debt, jobs and organisational capabilities."
+stage: active
+methods: ["Panel data", "Difference-in-differences", "Digital-trace data"]
 ---
-
-<!-- PLACEHOLDER: replace with your own question. -->
 
 ## Why it matters
 
-[Add the stake.]
+AI adoption may alter what work is done, how it is coordinated, and the quality of resulting outputs. Benefits and risks may differ across occupations, industries and technologies.
 
-## What we don't know yet
+## Questions I want to investigate
 
-- [Open question 1]
-- [Open question 2]
+- How do coding assistants relate to the accumulation of technical debt?
+- How is demand for skills and job roles changing as generative AI becomes more prevalent?
+- Which organisational factors shape whether new AI capabilities translate into productive outcomes?
 
-## How I would approach it
+## My starting point
 
-[Methods, data you could get, a first study you would run.]
+At ISB, I work on GitHub software-development panels and large-scale job-posting data, which inform this research agenda.
