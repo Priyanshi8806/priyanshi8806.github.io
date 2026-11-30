@@ -1,5 +1,7 @@
 ---
 import Icon from './Icon.astro';
+import { Image } from 'astro:assets';
+import portrait from '../portrait.png';
 import { site, nav } from '../config';
 import { url } from '../lib/url';
 
@@ -10,7 +12,7 @@ const isActive = (href: string) => path.startsWith(url(href));
 <header class="site-header">
   <div class="container bar">
     <a class="brand" href={url('/')}>
-      <span class="mono-mark" aria-hidden="true">{site.initials}</span>
+      <Image class="brand-portrait" src={portrait} alt="" width={36} height={36} />
       <span class="brand-name">{site.name}</span>
     </a>
 
@@ -85,16 +87,15 @@ const isActive = (href: string) => path.startsWith(url(href));
     font-weight: 500;
     margin-right: auto;
   }
-  .mono-mark {
-    display: grid;
-    place-items: center;
-    width: 30px;
-    height: 30px;
-    border-radius: 7px;
-    background: var(--accent);
-    color: var(--accent-ink);
-    font: 500 0.72rem/1 var(--font-mono);
-    letter-spacing: 0.02em;
+  .brand :global(.brand-portrait) {
+    display: block;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 1px solid var(--line);
+    flex-shrink: 0;
   }
   nav ul {
     display: flex;
