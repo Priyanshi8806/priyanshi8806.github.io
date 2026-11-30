@@ -194,3 +194,12 @@ sections:
 
       - what: "Prof. Manoj Kumar Tiwari"
         where: "Indian Institute of Management Mumbai · mkt009@gmail.com"
+
+      - what: "Prof. Bhavana Rai"
+        where: "Indian School of Business · Econometrics A"
+
+      - what: "Prof. Nishant Chadha"
+        where: "Research collaborator · Geographic Bias in LLMs"
+
+      - what: "Prof. Vasundhara Sharma"
+        where: "Research collaborator · AI Coding Assistants and Technical Debt"
