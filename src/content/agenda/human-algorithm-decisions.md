@@ -1,24 +1,22 @@
 ---
-title: When do people override algorithmic recommendations — and when should they?
+title: "When does AI-generated information improve decisions—and when does it mislead?"
 order: 1
-short: Human–algorithm decisions
-summary: Firms deploy forecasts and recommendations, but frontline managers routinely override them. I want to understand which overrides add value, which destroy it, and how the design of the system shapes that choice.
+short: "AI & decision quality"
+summary: "I study how the quality, context, and provenance of AI-generated information affect the decisions people and organizations make."
 stage: active
-methods: [Field data, Causal inference, Behavioral experiments]
+methods: ["LLM evaluation", "Causal inference", "Text analysis"]
 ---
-
-<!-- PLACEHOLDER: replace with your own question. Aim for ~150–250 words. -->
 
 ## Why it matters
 
-Organizations spend heavily on decision-support systems, yet the realized value depends on whether people actually follow, ignore, or improve on the recommendations. [Add a concrete stake: dollars, service levels, waste, fairness.]
+Generative AI can make information accessible at scale, but its reliability may vary across contexts and communities. Evaluating usefulness requires looking beyond fluency to the decision-relevant information being supplied.
 
-## What we don't know yet
+## Questions I want to investigate
 
-- Which kinds of private information do managers bring that the algorithm lacks?
-- Does showing *why* the algorithm recommends something change override behavior?
-- [Your open question here]
+- How do geographic and cultural contexts affect the quality of AI-generated responses?
+- When does adding local information improve AI outputs, and when do biases persist?
+- How should organizations evaluate decision-support systems before deploying them broadly?
 
-## How I would approach it
+## My starting point
 
-Combine **transaction-level field data** from [setting] with **quasi-experimental variation** in [how the recommendation is displayed / when it is introduced], and complement it with a **lab or online experiment** that isolates the mechanism.
+My research comparing LLM replies with human Reddit responses across matched Indian and US communities provides a basis for asking these questions.
