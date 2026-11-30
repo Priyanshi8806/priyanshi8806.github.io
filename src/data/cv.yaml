@@ -31,7 +31,7 @@ sections:
     items:
       - what: "Geographic Bias in LLMs: Evidence from Reddit Data"
         where: "Deepa Mani, Nishant Chadha, and Priyanshi"
-        when: "Accepted – CODE 2026–27"
+        when: "Extended abstract accepted – CODE 2027"
         details:
           - "Extended abstract accepted at the Conference on the Digital Economy (CODE); full manuscript in preparation."
 
@@ -141,8 +141,8 @@ sections:
         where: "Kuehne+Nagel, India"
         when: "Jul 2023 – Sep 2024"
         details:
-          - "Worked across pricing, solution design, and implementation in 3PL/4PL road logistics, supporting PAN-India enterprise transportation operations."
-          - "Developed pricing and forecasting analyses using XGBoost and recurrent neural networks."
+          - "Worked across sea, air, road and warehouse operations; used Warehouse Management Systems (WMS) and supported inventory scheduling."
+          - "Built an Excel-based tool for planning daily truck requirements under operational constraints; supported 500+ ocean and 150+ air shipments, warehouse staffing analysis, and logistics process improvement."
 
       - what: "Software Development Engineer Intern"
         where: "Akamai Technologies"
