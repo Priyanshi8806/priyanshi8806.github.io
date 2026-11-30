@@ -2,7 +2,7 @@
 title: The instrument that didn't work
 date: 2026-10-03
 kind: null-result
-summary: I tried using [weather shocks] as an instrument for override frequency. The first stage was weak. Here's what I learned and what I'm trying next.
+summary: I tried using [weather shocks] as an instrument for override frequency. The first stage was weak.
 tags: [causal inference, forecast overrides]
 project: forecast-overrides
 ---

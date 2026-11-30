@@ -17,7 +17,7 @@ export const site = {
 
   // Short introduction shown on the home page.
   intro:
-    'I am a Research Associate in Information Systems at the Indian School of Business. My work examines geographic differences in LLM responses, AI coding assistants, and technology adoption through large-scale datasets and quantitative analysis. Previously, at Kuehne+Nagel, I worked on freight operations, warehouse management systems, inventory scheduling, and Excel-based truck capacity planning. These experiences motivate my interest in how emerging technologies and optimisation can support robust decisions in supply chains and organizations.',
+    'I am a Research Associate in Information Systems at the Indian School of Business. I use large datasets to study how LLM responses vary across regions, how developers use AI coding assistants, and how people adopt new technologies. At Kuehne+Nagel, I worked on freight operations, warehouse management systems, inventory scheduling, and truck capacity planning in Excel. That work got me interested in how AI and optimisation can help people make decisions when supply-chain conditions change.',
 
   role: 'Research Associate, Indian School of Business',
   location: 'Hyderabad, India',

@@ -2,7 +2,7 @@
 title: Adding competition between retailers
 date: 2026-09-18
 kind: progress
-summary: Extending the data-sharing model to two competing retailers changes the sharing equilibrium in a surprising way.
+summary: Adding a second, competing retailer to the model changes the data-sharing equilibrium.
 tags: [modeling, supply chains]
 project: pos-data-sharing
 ---

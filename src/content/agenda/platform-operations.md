@@ -2,7 +2,7 @@
 title: "How does AI adoption change work and organisational processes?"
 order: 3
 short: "AI & organisational change"
-summary: "I am interested in the implications of generative AI for software work, technical debt, jobs and organisational capabilities."
+summary: "I study how coding assistants relate to technical debt, how generative AI affects demand for skills, and how organisations adopt these tools."
 stage: active
 methods: ["Panel data", "Difference-in-differences", "Digital-trace data"]
 ---

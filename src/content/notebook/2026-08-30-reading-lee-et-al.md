@@ -2,7 +2,7 @@
 title: "Re-reading Lee, Padmanabhan & Whang (1997)"
 date: 2026-08-30
 kind: reading-note
-summary: Notes on the four causes of the bullwhip effect and which ones information sharing actually fixes.
+summary: Notes on the four causes of the bullwhip effect and which ones information sharing can address.
 tags: [reading, bullwhip]
 ---
 
