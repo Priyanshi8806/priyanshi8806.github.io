@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Multi-Warehouse Inventory Optimization
 short: "Inventory optimization"
 kind: industry
