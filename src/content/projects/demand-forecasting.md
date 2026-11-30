@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Demand Forecasting Platform at [Company]
 short: "Demand forecasting"
 kind: industry
