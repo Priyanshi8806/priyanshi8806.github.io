@@ -1,6 +1,10 @@
 # Conferences and academic events. Newest first.
 # Inline markdown links are supported.
 
+- id: code2027
+  date: 2026-11-15
+  text: "Extended abstract accepted to CODE 2027: *Geographic Bias in LLMs: Evidence from Reddit Data* (with Deepa Mani and Nishant Chadha). Manuscript in preparation."
+
 - id: c5
   date: 2025-12-01
   text: "Attended the ISB–NBER Conference on Household Finance across the Lifecycle at the Indian School of Business."
