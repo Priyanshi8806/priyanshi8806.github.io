@@ -7,12 +7,12 @@ coverAlt: Priyanshi during her time at Kuehne+Nagel
 
 images:
   - src: ./icd-visit.jpg
-    alt: Priyanshi and colleagues between stacks of shipping containers at ICD Dadri
-    caption: At ICD Dadri, where road and rail connect inland container traffic to seaports.
+    alt: Priyanshi and colleagues between stacks of shipping containers at ICD Faridabad
+    caption: At ICD Faridabad, where road and rail connect inland container traffic to seaports.
 
   - src: ./container-operations.jpg
     alt: Priyanshi inside a freight container during an operational visit
-    caption: Inside a freight container during the ICD Dadri visit.
+    caption: Inside a freight container during the ICD Faridabad visit.
 
   - src: ./delhi-airport-warehouse.jpg
     alt: Priyanshi and colleagues on the warehouse floor at Delhi Cargo Service Centre
@@ -47,8 +47,8 @@ As part of our Air Logistics training at Kuehne+Nagel, we visited Delhi Cargo Se
 
 What stayed with me was how many teams have a hand in getting a time-sensitive shipment onto a flight. The visit gave me a clearer picture of how ground handlers and warehouse teams coordinate the movement of cargo and its paperwork.
 
-## Inland container depot, Dadri
+## Inland container depot, Faridabad
 
-At ICD Dadri, we saw how road and rail connect inland cargo to seaports. We learned how the depot handles and consolidates cargo for import and export, and how customs clearance fits into that work.
+At ICD Faridabad, an inland container depot (dry port) in Faridabad, Haryana, we saw how road and rail connect inland cargo to seaports. We learned how the depot handles and consolidates cargo for import and export, and how customs clearance fits into that work.
 
 Seeing the steps together made the handoff from road to rail easier to understand. Before a container can leave by rail, teams have to load and seal it, complete the paperwork and coordinate dispatch.
