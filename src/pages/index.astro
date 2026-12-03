@@ -7,6 +7,7 @@ import NewsList from '../components/NewsList.astro';
 import NotebookList from '../components/NotebookList.astro';
 import Icon from '../components/Icon.astro';
 import portrait from '../portrait.png';
+import fieldVisitPhoto from '../content/photos/kuehne-nagel-logistics-experience/icd-visit.jpg';
 import { site } from '../config';
 import { url } from '../lib/url';
 import { stageLabel } from '../lib/labels';
@@ -26,6 +27,21 @@ const agenda = await getAgenda();
         <h1>{site.question}</h1>
         <p class="lede">{site.intro}</p>
         <SocialLinks />
+        <section class="card field-visits" aria-labelledby="field-visits-title">
+          <Image
+            src={fieldVisitPhoto}
+            alt="The Kuehne+Nagel team between rows of shipping containers at ICD Dadri"
+            width={240}
+            loading="lazy"
+          />
+          <div>
+            <h2 id="field-visits-title">Logistics field visits</h2>
+            <ul>
+              <li><a href={url('/photos/kuehne-nagel-logistics-experience/#delhi-cargo-service-centre')}>Delhi Cargo Service Centre</a></li>
+              <li><a href={url('/photos/kuehne-nagel-logistics-experience/#inland-container-depot-dadri')}>ICD Dadri</a></li>
+            </ul>
+          </div>
+        </section>
       </div>
       <figure class="portrait">
         <Image src={portrait} alt={`Portrait of ${site.name}`} width={480} loading="eager" />
@@ -133,6 +149,35 @@ const agenda = await getAgenda();
   .lede {
     margin-bottom: 1.75rem;
   }
+  .field-visits {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+    width: fit-content;
+    margin-top: 1.25rem;
+    padding: 0.7rem 1rem 0.7rem 0.7rem;
+  }
+  .field-visits img {
+    width: 84px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: var(--radius);
+  }
+  .field-visits h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1.08rem;
+  }
+  .field-visits ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.85rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.87rem;
+  }
+
   .portrait {
     margin: 0;
   }
