@@ -7,16 +7,16 @@ coverAlt: Priyanshi during her time at Kuehne+Nagel
 
 images:
   - src: ./icd-visit.jpg
-    alt: Priyanshi during an inland container depot visit
-    caption: Sea Logistics / ICD — Exposure to container handling, inland movement, and intermodal logistics operations.
+    alt: Priyanshi and colleagues between stacks of shipping containers at ICD Dadri
+    caption: At ICD Dadri, where road and rail connect inland container traffic to seaports.
 
   - src: ./container-operations.jpg
     alt: Priyanshi inside a freight container during an operational visit
-    caption: Sea Logistics / ICD — Observing container operations and the physical infrastructure supporting freight movement.
+    caption: Inside a freight container during the ICD Dadri visit.
 
   - src: ./delhi-airport-warehouse.jpg
-    alt: Priyanshi during a visit to an airport cargo facility
-    caption: Air Logistics — Exposure to airport cargo operations and time-sensitive logistics workflows.
+    alt: Priyanshi and colleagues on the warehouse floor at Delhi Cargo Service Centre
+    caption: Inside Delhi Cargo Service Centre during Kuehne+Nagel's Air Logistics training.
 
   - src: ./Global_logistics_air_logistics_meet.jpg
     alt: Priyanshi with colleagues during an air logistics meeting
@@ -40,3 +40,15 @@ At Kuehne+Nagel, I worked primarily in Road Logistics while gaining exposure to 
 Working across road movement planning while observing sea logistics, air cargo, warehousing, and 4PL coordination helped me understand how physical operations, information flows, and managerial decision-making interact across a supply chain.
 
 These experiences shaped my continuing interest in Operations and Information Systems.
+
+## Delhi Cargo Service Centre
+
+As part of our Air Logistics training at Kuehne+Nagel, we visited Delhi Cargo Service Centre (DCSC). We followed the steps a shipment goes through at the facility, from truck dock operations and cargo handling to X-ray screening, customs clearance and documentation. We also saw how warehouse teams label, pack and palletise cargo.
+
+What stayed with me was how many teams have a hand in getting a time-sensitive shipment onto a flight. The visit gave me a clearer picture of how ground handlers and warehouse teams coordinate the movement of cargo and its paperwork.
+
+## Inland container depot, Dadri
+
+At ICD Dadri, we saw how road and rail connect inland cargo to seaports. We learned how the depot handles and consolidates cargo for import and export, and how customs clearance fits into that work.
+
+Seeing the steps together made the handoff from road to rail easier to understand. Before a container can leave by rail, teams have to load and seal it, complete the paperwork and coordinate dispatch.
